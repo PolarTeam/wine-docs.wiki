@@ -17,4 +17,21 @@ Développement en utilisant un boilerplate React/Redux/Webpack
 
 ### Vision
 Application python utilisant opencv, picamera & Tensorflow
-* Mode caméra, permettant la capture 
+* Mode caméra, permettant la capture
+* Fonction IN / Out apres capture
+* Intégration de l'OCR Tensorflow
+* Interface avec API Server pour générer un event (envoi image + string ocr + type d'event)
+
+### Hardware
+Une carte fille intégrant 
+* un écran tactile
+* de l'éclairage
+* le capteur photo
+* le capteur de distance
+
+### Packaging
+* un joli boitier
+* un joli portail
+
+
+:)
